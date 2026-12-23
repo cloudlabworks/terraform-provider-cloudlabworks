@@ -1,0 +1,7 @@
+/dist/
+/terraform-provider-cloudlabworks
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfplan
