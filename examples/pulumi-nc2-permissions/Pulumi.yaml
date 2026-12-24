@@ -5,7 +5,7 @@ packages:
     source: terraform-provider
     version: 1.5.1
     parameters:
-      - cloudlabworks/cloudlabworks
+      - registry.opentofu.org/cloudlabworks/cloudlabworks
       - 0.1.0
 variables:
   awsOnboarding:
