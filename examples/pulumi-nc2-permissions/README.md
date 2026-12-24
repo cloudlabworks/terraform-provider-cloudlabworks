@@ -2,7 +2,7 @@
 
 This example wraps the same CloudLab Works Terraform provider using the Pulumi Terraform bridge. It reads publicly documented requirements; it creates no cloud resources and needs no cloud credentials.
 
-**Availability:** The YAML lookup has been verified with a locally packaged CloudLab Works provider. Run the registry-backed example once version 0.1.0 is listed in the Terraform Registry. No public CloudLab Works Pulumi install is claimed yet.
+**Availability:** The YAML lookup has been verified with a locally packaged CloudLab Works provider. Run the registry-backed example once version 0.1.0 is listed in the OpenTofu Registry. No public CloudLab Works Pulumi install is claimed yet.
 
 From this directory, using Pulumi CLI 3.283.0 or compatible:
 
