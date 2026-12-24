@@ -1,0 +1,19 @@
+name: cloudlabworks-nc2-permissions
+runtime: yaml
+packages:
+  cloudlabworks:
+    source: terraform-provider
+    version: 1.5.1
+    parameters:
+      - cloudlabworks/cloudlabworks
+      - 0.1.0
+variables:
+  awsOnboarding:
+    fn::invoke:
+      function: cloudlabworks:index:getNc2Permissions
+      arguments:
+        cloud: aws
+        role: onboarding-user
+      return: permissionCount
+outputs:
+  awsPermissionCount: ${awsOnboarding}
