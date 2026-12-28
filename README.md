@@ -12,6 +12,8 @@ See [the working example](examples/nc2-permissions/main.tf). It reads all four r
 
 ## Development
 
-Run `go test ./...` and `go vet ./...`. Use a filesystem mirror for end-to-end testing before registry publication. The example uses the CLI's default registry; use the OpenTofu registry source explicitly if needed.
+Run `go test ./...` and `go vet ./...`. Use a filesystem mirror for end-to-end testing of unreleased builds. The example uses the CLI's default registry.
 
-Registry publication is pending. Do not expect a clean registry install until a signed release is indexed.
+## Install
+
+The provider is published on the [Terraform Registry](https://registry.terraform.io/providers/cloudlabworks/cloudlabworks/latest) and the [OpenTofu Registry](https://search.opentofu.org/provider/cloudlabworks/cloudlabworks/latest) as `cloudlabworks/cloudlabworks`. Releases are signed. Documentation lives in [`docs/`](docs/index.md) and is rendered on both registries.
